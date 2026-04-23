@@ -1,0 +1,4 @@
+.terraform
+.codex
+terraform.*
+codex.resume
